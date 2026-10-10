@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://webperdictors.vercel.app/sitemap.xml",
+    sitemap: "https://www.webperdictors.com/sitemap.xml",
   };
 }

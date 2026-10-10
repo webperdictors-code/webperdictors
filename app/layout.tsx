@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { faqs } from "@/lib/data";
 
-const siteUrl = "https://webperdictors.vercel.app";
+const siteUrl = "https://www.webperdictors.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
