@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { faqs } from "@/lib/data";
 
 const siteUrl = "https://www.webperdictors.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Webperdictors — Build & Launch Your SaaS MVP in 14 Days",
+    default: "Webperdictors | SaaS MVP & Web Development Company in Sialkot",
     template: "%s | Webperdictors",
   },
   description:
-    "Webperdictors is a digital product studio building production-ready SaaS MVPs, web applications, and AI integrations for founders across the USA, UK, France & worldwide. Ship in 14 days.",
+    "Webperdictors is a Sialkot-based web development studio building SaaS MVPs, web apps, Bubble apps and AI integrations for clients in Pakistan and worldwide.",
   keywords: [
     "SaaS MVP development",
     "SaaS development agency USA",
@@ -21,7 +20,8 @@ export const metadata: Metadata = {
     "AI integration agency",
     "Next.js MVP development",
     "Full-stack web developers",
-    "Sialkot web development agency",
+    "web development company in Sialkot",
+    "software house in Sialkot",
     "hire SaaS developer",
     "Webperdictors",
   ],
@@ -30,19 +30,13 @@ export const metadata: Metadata = {
   publisher: "Webperdictors",
   alternates: {
     canonical: siteUrl,
-    languages: {
-      "en-US": siteUrl,
-      "en-GB": siteUrl,
-      "fr-FR": siteUrl,
-      "x-default": siteUrl,
-    },
   },
   openGraph: {
     type: "website",
     locale: "en_US",
     url: siteUrl,
     siteName: "Webperdictors",
-    title: "Webperdictors — Build & Launch Your SaaS MVP in 14 Days",
+    title: "Webperdictors | SaaS MVP & Web Development Company in Sialkot",
     description:
       "Digital product studio building production-ready SaaS MVPs, web applications, and AI integrations for founders in the US, UK, France & worldwide.",
     images: [
@@ -56,7 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Webperdictors — Build & Launch Your SaaS MVP in 14 Days",
+    title: "Webperdictors | SaaS MVP & Web Development Company in Sialkot",
     description:
       "Digital product studio building production-ready SaaS MVPs, web applications, and AI integrations for founders in the US, UK, France & worldwide.",
     images: ["/og-image.png"],
@@ -90,14 +84,14 @@ export default function RootLayout({
         "@type": ["ProfessionalService", "LocalBusiness"],
         "@id": `${siteUrl}/#organization`,
         name: "Webperdictors",
-        alternateName: ["Web Perdictors", "Webperdictors Studio"],
+        alternateName: ["Web Perdictors", "Web Predictor", "Webperdictors Studio"],
         url: siteUrl,
         logo: `${siteUrl}/logo-badge.png`,
         image: `${siteUrl}/og-image.png`,
         description:
           "Webperdictors is a digital product studio headquartered in Sialkot, Pakistan, building production-ready SaaS MVPs, web applications, and AI integrations for founders in the United States, United Kingdom, France, and worldwide.",
         email: "webperdictors@gmail.com",
-        priceRange: "$400 - $1000+",
+        priceRange: "$200 - $1000+",
         currenciesAccepted: "USD, EUR, GBP",
         paymentAccepted: "Stripe, Credit Card, Bank Transfer",
         address: {
@@ -112,6 +106,7 @@ export default function RootLayout({
           longitude: 74.5229,
         },
         areaServed: [
+          { "@type": "City", name: "Sialkot" },
           { "@type": "Country", name: "United States", identifier: "US" },
           { "@type": "Country", name: "United Kingdom", identifier: "GB" },
           { "@type": "Country", name: "France", identifier: "FR" },
@@ -187,18 +182,6 @@ export default function RootLayout({
         url: siteUrl,
         name: "Webperdictors",
         description: "We Build & Launch Your SaaS MVP in 14 Days",
-      },
-      {
-        "@type": "FAQPage",
-        "@id": `${siteUrl}/#faq`,
-        mainEntity: faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: faq.answer,
-          },
-        })),
       },
     ],
   };
